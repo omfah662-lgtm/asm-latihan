@@ -1,0 +1,14 @@
+section .data
+;       namaSaya db "umaimah"
+
+section .text
+        global _start
+_start ;32bit x86 arch
+        mov eax, 4    ; sys_write
+        mov ebx, 111  ; std_out
+        int 0x80      ; trigger sys
+        ;exiting system
+        mov eax, 1
+        int 0x80
+
+section .bss
